@@ -1,24 +1,132 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-TW">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TESTTTT | WANG</title>
+  <title>WANG 同學 | 三好學生個人頁面</title>
   <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700;900&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet" />
 </head>
 <body>
 
+  <!-- 榮譽欄 -->
+  <div class="honor-bar">
+    🏅 德 &nbsp;|&nbsp; 智 &nbsp;|&nbsp; 體 &nbsp;&nbsp;——&nbsp;&nbsp; 三好學生榮譽榜
+  </div>
+
   <!-- Hero Section -->
   <header class="hero">
+    <div class="notebook-lines"></div>
     <div class="container hero-content">
-      <h1 class="hero-name">WANG</h1>
-      <p class="hero-tagline">
-        A simple platform to help students quickly find exam information.
-      </p>
+      <div class="student-card">
+        <div class="card-header">
+          <span class="stamp">優</span>
+          <div>
+            <div class="card-label">學生姓名</div>
+            <h1 class="hero-name">王 同 學</h1>
+          </div>
+        </div>
+        <div class="card-divider"></div>
+        <p class="hero-tagline">
+          致力打造簡單易用的平台，<br/>協助同學快速查詢考試資訊。
+        </p>
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-primary">查看作品 →</a>
+          <a href="#contact" class="btn btn-secondary">聯絡本人</a>
+        </div>
+      </div>
+      <div class="decoration-stars">
+        <span class="star s1">★</span>
+        <span class="star s2">★</span>
+        <span class="star s3">☆</span>
+        <span class="star s4">★</span>
+      </div>
 
-      <div class="hero-buttons">
-        <a href="#about" class="btn btn-primary">View Work</a>
-        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      <!-- 插圖：日系療癒小兔 -->
+      <div class="hero-illustration">
+        <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg" width="240" height="200">
+          <defs>
+            <radialGradient id="bgCircle" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fde8f0" stop-opacity="0.6"/>
+              <stop offset="100%" stop-color="#fde8f0" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <!-- 背景光暈 -->
+          <ellipse cx="120" cy="130" rx="90" ry="60" fill="url(#bgCircle)"/>
+
+          <!-- 草地 -->
+          <ellipse cx="120" cy="168" rx="85" ry="18" fill="#c8e6b0" opacity="0.5"/>
+
+          <!-- 後排小花 (左) -->
+          <circle cx="45" cy="140" r="8" fill="#f9c4d2"/>
+          <circle cx="37" cy="136" r="6" fill="#f9c4d2"/>
+          <circle cx="53" cy="136" r="6" fill="#f9c4d2"/>
+          <circle cx="45" cy="132" r="6" fill="#f9c4d2"/>
+          <circle cx="45" cy="138" r="5" fill="#fff0f5"/>
+          <line x1="45" y1="148" x2="45" y2="165" stroke="#7ab648" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M45 158 Q35 154 32 148" stroke="#7ab648" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+          <!-- 後排小花 (右) -->
+          <circle cx="195" cy="138" r="8" fill="#b5d5f5"/>
+          <circle cx="187" cy="133" r="6" fill="#b5d5f5"/>
+          <circle cx="203" cy="133" r="6" fill="#b5d5f5"/>
+          <circle cx="195" cy="130" r="6" fill="#b5d5f5"/>
+          <circle cx="195" cy="136" r="5" fill="#e8f4ff"/>
+          <line x1="195" y1="146" x2="195" y2="165" stroke="#7ab648" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M195 156 Q205 152 208 146" stroke="#7ab648" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+          <!-- 小兔身體 -->
+          <ellipse cx="120" cy="148" rx="32" ry="26" fill="#f5f0eb"/>
+          <!-- 小兔頭 -->
+          <ellipse cx="120" cy="112" rx="26" ry="24" fill="#f5f0eb"/>
+          <!-- 耳朵 -->
+          <ellipse cx="107" cy="85" rx="7" ry="18" fill="#f5f0eb"/>
+          <ellipse cx="107" cy="85" rx="4" ry="13" fill="#f9c4d2"/>
+          <ellipse cx="133" cy="85" rx="7" ry="18" fill="#f5f0eb"/>
+          <ellipse cx="133" cy="85" rx="4" ry="13" fill="#f9c4d2"/>
+          <!-- 眼睛 -->
+          <ellipse cx="112" cy="114" rx="4" ry="4.5" fill="#3d2b1a"/>
+          <ellipse cx="128" cy="114" rx="4" ry="4.5" fill="#3d2b1a"/>
+          <circle cx="113.5" cy="112.5" r="1.5" fill="white"/>
+          <circle cx="129.5" cy="112.5" r="1.5" fill="white"/>
+          <!-- 鼻子 -->
+          <ellipse cx="120" cy="121" rx="2.5" ry="2" fill="#f9a8b8"/>
+          <!-- 嘴巴 -->
+          <path d="M117 123 Q120 127 123 123" stroke="#c97b8a" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+          <!-- 腮紅 -->
+          <ellipse cx="108" cy="120" rx="6" ry="4" fill="#f9c4d2" opacity="0.55"/>
+          <ellipse cx="132" cy="120" rx="6" ry="4" fill="#f9c4d2" opacity="0.55"/>
+          <!-- 小手抱著花 -->
+          <ellipse cx="93" cy="150" rx="8" ry="7" fill="#f5f0eb"/>
+          <ellipse cx="147" cy="150" rx="8" ry="7" fill="#f5f0eb"/>
+          <!-- 手裡的小花束 -->
+          <line x1="120" y1="155" x2="120" y2="175" stroke="#7ab648" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="120" cy="152" r="6" fill="#f9c4d2"/>
+          <circle cx="113" cy="148" r="5" fill="#ffd6e0"/>
+          <circle cx="127" cy="148" r="5" fill="#ffd6e0"/>
+          <circle cx="116" cy="143" r="5" fill="#f9c4d2"/>
+          <circle cx="124" cy="143" r="5" fill="#ffd6e0"/>
+          <circle cx="120" cy="140" r="4" fill="#fff0f5"/>
+
+          <!-- 散落小元素 -->
+          <!-- 左側葉子 -->
+          <path d="M68 155 Q60 145 70 138 Q72 148 68 155Z" fill="#9ecf6e" opacity="0.7"/>
+          <path d="M75 160 Q65 148 77 142 Q77 153 75 160Z" fill="#7ab648" opacity="0.6"/>
+          <!-- 右側葉子 -->
+          <path d="M172 155 Q180 145 170 138 Q168 148 172 155Z" fill="#9ecf6e" opacity="0.7"/>
+          <path d="M165 160 Q175 148 163 142 Q163 153 165 160Z" fill="#7ab648" opacity="0.6"/>
+
+          <!-- 飄落花瓣 -->
+          <ellipse cx="80" cy="100" rx="5" ry="3" fill="#f9c4d2" opacity="0.6" transform="rotate(-30 80 100)"/>
+          <ellipse cx="165" cy="95" rx="4" ry="2.5" fill="#b5d5f5" opacity="0.6" transform="rotate(20 165 95)"/>
+          <ellipse cx="55" cy="125" rx="4" ry="2.5" fill="#ffd6e0" opacity="0.5" transform="rotate(40 55 125)"/>
+          <ellipse cx="185" cy="120" rx="5" ry="3" fill="#c8e6b0" opacity="0.6" transform="rotate(-20 185 120)"/>
+
+          <!-- 小愛心 -->
+          <path d="M90 88 Q92 84 94 84 Q96 84 96 87 Q96 90 90 94 Q84 90 84 87 Q84 84 86 84 Q88 84 90 88Z" fill="#f9a8b8" opacity="0.55"/>
+          <path d="M155 92 Q157 88 159 88 Q161 88 161 91 Q161 94 155 98 Q149 94 149 91 Q149 88 151 88 Q153 88 155 92Z" fill="#b5d5f5" opacity="0.5"/>
+        </svg>
+        <p class="illus-caption">✿ 春日療癒小兔 ✿</p>
       </div>
     </div>
   </header>
@@ -26,26 +134,246 @@
   <!-- About Section -->
   <section id="about" class="section about">
     <div class="container">
-      <h2 class="section-title">About</h2>
-      <p class="about-text">
-        I am a student building simple tools to help others quickly access important exam information.
-        This project focuses on clarity, speed, and usability.
-      </p>
+      <div class="section-header">
+        <div class="section-num">01</div>
+        <h2 class="section-title">自我介紹</h2>
+      </div>
+      <div class="about-box">
+        <div class="about-stamp-area">
+          <div class="round-stamp">良好<br/><span>GOOD</span></div>
+        </div>
+        <p class="about-text">
+          本人為一名認真負責的同學，專注於開發實用工具，<br/>
+          幫助大家快速取得重要的考試資訊。<br/><br/>
+          本專案以清晰、快速、易用為核心理念，<br/>
+          歡迎各位同學多加利用。
+        </p>
+      </div>
+      <div class="checklist">
+        <div class="check-item">✔ 按時完成任務</div>
+        <div class="check-item">✔ 樂於助人</div>
+        <div class="check-item">✔ 積極學習新技術</div>
+      </div>
+
+      <!-- 插圖：日系花園小場景 -->
+      <div class="about-illustration">
+        <svg viewBox="0 0 400 130" xmlns="http://www.w3.org/2000/svg" width="100%" height="130">
+          <defs>
+            <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fff9c4" stop-opacity="0.7"/>
+              <stop offset="100%" stop-color="#fff9c4" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <!-- 地面草皮 -->
+          <ellipse cx="200" cy="118" rx="185" ry="18" fill="#d4edaa" opacity="0.45"/>
+
+          <!-- 太陽 -->
+          <circle cx="340" cy="28" r="18" fill="#fff9c4" opacity="0.9"/>
+          <circle cx="340" cy="28" r="26" fill="url(#sunGlow)"/>
+          <!-- 太陽光芒 -->
+          <line x1="340" y1="4" x2="340" y2="0" stroke="#f5c842" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+          <line x1="358" y1="10" x2="362" y2="7" stroke="#f5c842" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+          <line x1="365" y1="28" x2="370" y2="28" stroke="#f5c842" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+          <line x1="358" y1="46" x2="362" y2="50" stroke="#f5c842" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+          <line x1="322" y1="10" x2="318" y2="7" stroke="#f5c842" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+          <line x1="315" y1="28" x2="310" y2="28" stroke="#f5c842" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+          <line x1="322" y1="46" x2="318" y2="50" stroke="#f5c842" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+          <!-- 小鳥 (左) -->
+          <path d="M48 35 Q55 28 62 35" stroke="#8badc7" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M62 35 Q68 28 75 35" stroke="#8badc7" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <!-- 小鳥 (右高) -->
+          <path d="M95 22 Q100 16 106 22" stroke="#8badc7" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M106 22 Q111 16 117 22" stroke="#8badc7" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+          <!-- 花1：粉色雛菊 (左) -->
+          <line x1="55" y1="118" x2="55" y2="72" stroke="#7ab648" stroke-width="3" stroke-linecap="round"/>
+          <path d="M55 100 Q42 96 40 88" stroke="#7ab648" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M55 95 Q68 90 70 82" stroke="#9ecf6e" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="55" cy="68" r="13" fill="#f9c4d2"/>
+          <circle cx="42" cy="64" r="9" fill="#f9c4d2"/>
+          <circle cx="68" cy="64" r="9" fill="#f9c4d2"/>
+          <circle cx="48" cy="55" r="9" fill="#fde8f0"/>
+          <circle cx="62" cy="55" r="9" fill="#fde8f0"/>
+          <circle cx="55" cy="52" r="9" fill="#f9c4d2"/>
+          <circle cx="55" cy="64" r="8" fill="#fff5e6"/>
+
+          <!-- 花2：薰衣草色 (中左) -->
+          <line x1="130" y1="118" x2="130" y2="80" stroke="#7ab648" stroke-width="3" stroke-linecap="round"/>
+          <path d="M130 105 Q118 100 116 93" stroke="#9ecf6e" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="130" cy="75" r="11" fill="#d4b8f0"/>
+          <circle cx="119" cy="70" r="8" fill="#c9a8e8"/>
+          <circle cx="141" cy="70" r="8" fill="#d4b8f0"/>
+          <circle cx="124" cy="62" r="8" fill="#e2d0f8"/>
+          <circle cx="136" cy="62" r="8" fill="#c9a8e8"/>
+          <circle cx="130" cy="58" r="8" fill="#d4b8f0"/>
+          <circle cx="130" cy="70" r="7" fill="#f8f0ff"/>
+
+          <!-- 花3：向日葵風 (中) -->
+          <line x1="205" y1="118" x2="205" y2="55" stroke="#5a8a3c" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M205 90 Q190 82 188 70" stroke="#7ab648" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M205 85 Q220 78 222 66" stroke="#5a8a3c" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- 花瓣 -->
+          <ellipse cx="205" cy="40" rx="8" ry="13" fill="#ffd54f" opacity="0.9"/>
+          <ellipse cx="205" cy="70" rx="8" ry="13" fill="#ffd54f" opacity="0.9"/>
+          <ellipse cx="192" cy="55" rx="13" ry="8" fill="#ffd54f" opacity="0.9"/>
+          <ellipse cx="218" cy="55" rx="13" ry="8" fill="#ffd54f" opacity="0.9"/>
+          <ellipse cx="196" cy="44" rx="9" ry="13" fill="#ffcc02" opacity="0.85" transform="rotate(-45 196 44)"/>
+          <ellipse cx="214" cy="44" rx="9" ry="13" fill="#ffcc02" opacity="0.85" transform="rotate(45 214 44)"/>
+          <ellipse cx="196" cy="66" rx="9" ry="13" fill="#ffd54f" opacity="0.85" transform="rotate(45 196 66)"/>
+          <ellipse cx="214" cy="66" rx="9" ry="13" fill="#ffcc02" opacity="0.85" transform="rotate(-45 214 66)"/>
+          <!-- 花心 -->
+          <circle cx="205" cy="55" r="14" fill="#8b5e1a"/>
+          <circle cx="205" cy="55" r="10" fill="#a0721e"/>
+          <!-- 花心點點 -->
+          <circle cx="201" cy="51" r="1.5" fill="#c8943a" opacity="0.7"/>
+          <circle cx="207" cy="50" r="1.5" fill="#c8943a" opacity="0.7"/>
+          <circle cx="213" cy="53" r="1.5" fill="#c8943a" opacity="0.7"/>
+          <circle cx="211" cy="59" r="1.5" fill="#c8943a" opacity="0.7"/>
+          <circle cx="205" cy="62" r="1.5" fill="#c8943a" opacity="0.7"/>
+          <circle cx="199" cy="59" r="1.5" fill="#c8943a" opacity="0.7"/>
+          <circle cx="197" cy="53" r="1.5" fill="#c8943a" opacity="0.7"/>
+
+          <!-- 花4：藍色小花 (中右) -->
+          <line x1="275" y1="118" x2="275" y2="80" stroke="#7ab648" stroke-width="3" stroke-linecap="round"/>
+          <path d="M275 100 Q263 94 262 86" stroke="#9ecf6e" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <circle cx="275" cy="75" r="10" fill="#b5d5f5"/>
+          <circle cx="265" cy="70" r="8" fill="#9fc8f0"/>
+          <circle cx="285" cy="70" r="8" fill="#b5d5f5"/>
+          <circle cx="269" cy="62" r="8" fill="#c8dff8"/>
+          <circle cx="281" cy="62" r="8" fill="#9fc8f0"/>
+          <circle cx="275" cy="59" r="8" fill="#b5d5f5"/>
+          <circle cx="275" cy="70" r="7" fill="#e8f4ff"/>
+
+          <!-- 蝴蝶 -->
+          <path d="M155 48 Q145 38 138 45 Q145 55 155 48Z" fill="#f9c4d2" opacity="0.8"/>
+          <path d="M155 48 Q165 38 172 45 Q165 55 155 48Z" fill="#fde8f0" opacity="0.8"/>
+          <path d="M155 48 Q145 58 140 52 Q147 45 155 48Z" fill="#f9c4d2" opacity="0.7"/>
+          <path d="M155 48 Q165 58 170 52 Q163 45 155 48Z" fill="#fde8f0" opacity="0.7"/>
+          <ellipse cx="155" cy="48" rx="2.5" ry="4" fill="#8b5e1a" opacity="0.6"/>
+          <line x1="155" y1="44" x2="150" y2="39" stroke="#8b5e1a" stroke-width="1" opacity="0.5" stroke-linecap="round"/>
+          <line x1="155" y1="44" x2="160" y2="39" stroke="#8b5e1a" stroke-width="1" opacity="0.5" stroke-linecap="round"/>
+
+          <!-- 飄落花瓣 -->
+          <ellipse cx="85" cy="45" rx="5" ry="3" fill="#f9c4d2" opacity="0.5" transform="rotate(-40 85 45)"/>
+          <ellipse cx="240" cy="30" rx="4" ry="2.5" fill="#d4b8f0" opacity="0.5" transform="rotate(20 240 30)"/>
+          <ellipse cx="310" cy="75" rx="5" ry="3" fill="#b5d5f5" opacity="0.4" transform="rotate(-15 310 75)"/>
+          <ellipse cx="175" cy="95" rx="4" ry="2.5" fill="#ffd54f" opacity="0.4" transform="rotate(35 175 95)"/>
+        </svg>
+      </div>
     </div>
   </section>
 
   <!-- Contact Section -->
   <section id="contact" class="section contact">
     <div class="container">
-      <h2 class="section-title">Contact</h2>
+      <div class="section-header">
+        <div class="section-num">02</div>
+        <h2 class="section-title">聯絡方式</h2>
+      </div>
+      <div class="contact-card">
+        <ul class="contact-list">
+          <li>
+            <span class="contact-icon">✉</span>
+            <span class="contact-label">電子郵件：</span>
+            <a href="mailto:your@email.com">your@email.com</a>
+          </li>
+          <li>
+            <span class="contact-icon">⌨</span>
+            <span class="contact-label">GitHub：</span>
+            <a href="#">https://github.com/yourname</a>
+          </li>
+          <li>
+            <span class="contact-icon">👤</span>
+            <span class="contact-label">LinkedIn：</span>
+            <a href="#">https://linkedin.com/in/yourname</a>
+          </li>
+        </ul>
+        <div class="contact-note">※ 歡迎各位同學、老師不吝賜教 🙏</div>
+      </div>
 
-      <ul class="contact-list">
-        <li>Email: <a href="mailto:your@email.com">your@email.com</a></li>
-        <li>GitHub: <a href="#">https://github.com/yourname</a></li>
-        <li>LinkedIn: <a href="#">https://linkedin.com/in/yourname</a></li>
-      </ul>
+      <!-- 插圖：療癒小貓咪 -->
+      <div class="contact-illustration">
+        <svg viewBox="0 0 220 130" xmlns="http://www.w3.org/2000/svg" width="220" height="130">
+          <!-- 草地 -->
+          <ellipse cx="110" cy="118" rx="95" ry="14" fill="#d4edaa" opacity="0.4"/>
+
+          <!-- 信封 -->
+          <rect x="10" y="55" width="90" height="62" rx="6" fill="#fff8f0" stroke="#e8cdb0" stroke-width="2"/>
+          <!-- 信封摺痕 -->
+          <path d="M10 55 L55 85 L100 55" fill="#fde8d0" stroke="#e8cdb0" stroke-width="1.5"/>
+          <line x1="10" y1="117" x2="42" y2="88" stroke="#e8cdb0" stroke-width="1.2" opacity="0.6"/>
+          <line x1="100" y1="117" x2="68" y2="88" stroke="#e8cdb0" stroke-width="1.2" opacity="0.6"/>
+          <!-- 信封花紋 -->
+          <circle cx="55" cy="78" r="5" fill="#f9c4d2" opacity="0.6"/>
+          <circle cx="47" cy="86" r="3.5" fill="#f9c4d2" opacity="0.4"/>
+          <circle cx="63" cy="86" r="3.5" fill="#fde8f0" opacity="0.4"/>
+
+          <!-- 小花裝飾 (信封旁) -->
+          <line x1="15" y1="117" x2="15" y2="96" stroke="#7ab648" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="15" cy="91" r="7" fill="#f9c4d2"/>
+          <circle cx="9" cy="88" r="5" fill="#fde8f0"/>
+          <circle cx="21" cy="88" r="5" fill="#f9c4d2"/>
+          <circle cx="15" cy="84" r="5" fill="#fde8f0"/>
+          <circle cx="15" cy="90" r="4" fill="#fff5f8"/>
+
+          <!-- 貓咪身體 -->
+          <ellipse cx="155" cy="100" rx="38" ry="28" fill="#f5ede0"/>
+          <!-- 貓咪頭 -->
+          <ellipse cx="155" cy="68" rx="30" ry="28" fill="#f5ede0"/>
+          <!-- 貓耳 -->
+          <polygon points="130,50 126,30 142,46" fill="#f5ede0"/>
+          <polygon points="132,48 129,34 140,45" fill="#f9c4d2" opacity="0.7"/>
+          <polygon points="180,50 184,30 168,46" fill="#f5ede0"/>
+          <polygon points="178,48 181,34 170,45" fill="#f9c4d2" opacity="0.7"/>
+          <!-- 條紋 -->
+          <path d="M138 56 Q142 52 146 56" stroke="#ddc9a8" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+          <path d="M164 56 Q168 52 172 56" stroke="#ddc9a8" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"/>
+          <path d="M151 48 Q155 44 159 48" stroke="#ddc9a8" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+          <!-- 眼睛 (彎彎的開心眼) -->
+          <path d="M144 68 Q148 63 152 68" stroke="#3d2b1a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M158 68 Q162 63 166 68" stroke="#3d2b1a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <!-- 鼻子 -->
+          <path d="M152 74 L155 77 L158 74 Q155 72 152 74Z" fill="#f9a8b8"/>
+          <!-- 嘴巴 -->
+          <path d="M155 77 Q150 82 147 80" stroke="#c97b8a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <path d="M155 77 Q160 82 163 80" stroke="#c97b8a" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <!-- 鬍鬚 -->
+          <line x1="125" y1="74" x2="142" y2="76" stroke="#8b7355" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+          <line x1="125" y1="78" x2="142" y2="78" stroke="#8b7355" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+          <line x1="168" y1="76" x2="185" y2="74" stroke="#8b7355" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+          <line x1="168" y1="78" x2="185" y2="78" stroke="#8b7355" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+          <!-- 腮紅 -->
+          <ellipse cx="141" cy="77" rx="7" ry="5" fill="#f9c4d2" opacity="0.5"/>
+          <ellipse cx="169" cy="77" rx="7" ry="5" fill="#f9c4d2" opacity="0.5"/>
+          <!-- 尾巴 -->
+          <path d="M117 108 Q100 100 105 88 Q110 78 120 88" stroke="#f5ede0" stroke-width="10" fill="none" stroke-linecap="round"/>
+          <path d="M117 108 Q100 100 105 88 Q110 78 120 88" stroke="#e8d9c0" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+          <!-- 前腳 -->
+          <ellipse cx="140" cy="122" rx="12" ry="7" fill="#f0e4d0"/>
+          <ellipse cx="170" cy="122" rx="12" ry="7" fill="#f0e4d0"/>
+          <!-- 肉球 -->
+          <circle cx="140" cy="124" r="3" fill="#f9c4d2" opacity="0.6"/>
+          <circle cx="170" cy="124" r="3" fill="#f9c4d2" opacity="0.6"/>
+
+          <!-- 飄散愛心 -->
+          <path d="M195 42 Q197 38 199 38 Q201 38 201 41 Q201 44 195 48 Q189 44 189 41 Q189 38 191 38 Q193 38 195 42Z" fill="#f9c4d2" opacity="0.6"/>
+          <path d="M208 28 Q210 25 212 25 Q214 25 214 27 Q214 30 208 33 Q202 30 202 27 Q202 25 204 25 Q206 25 208 28Z" fill="#b5d5f5" opacity="0.55"/>
+
+          <!-- 小星星 -->
+          <circle cx="200" cy="60" r="2.5" fill="#ffd54f" opacity="0.6"/>
+          <circle cx="210" cy="75" r="2" fill="#f9c4d2" opacity="0.5"/>
+          <circle cx="112" cy="40" r="2" fill="#d4b8f0" opacity="0.5"/>
+        </svg>
+        <p class="illus-caption">🐱 期待您的來信 ♡</p>
+      </div>
     </div>
   </section>
+
+  <footer class="footer">
+    <p>© 王同學 &nbsp;|&nbsp; 三好學生個人網站 &nbsp;|&nbsp; 德智體並重</p>
+  </footer>
 
   <script src="main.js"></script>
 </body>
